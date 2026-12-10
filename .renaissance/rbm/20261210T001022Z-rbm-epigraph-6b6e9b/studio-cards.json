@@ -1,0 +1,144 @@
+{
+  "runId": "20261210T001022Z-rbm-epigraph-6b6e9b",
+  "stage": "rbm",
+  "repo": "jedisherpa/epigraph",
+  "skillVersion": "1.1.0",
+  "title": "Epigraph: drawings, then the song",
+  "subtitle": "A geometry studio and two timed pieces are in the tree; the soundtracks are not.",
+  "aimQuote": "A stranger can test Epigraph by opening the home page and checking a canvas timed to Leverage or Fifth, then a Constructions view that draws a named theorem from its formula.",
+  "recommendation": "Attest the aim, then decide whether to restore public/fifth.mp3 and public/song.mp3 or stop the player from requesting them.",
+  "strongestObjection": "The piece described as timed to music cannot play from this commit: both mp3 paths are gitignored and missing, and playback was not run.",
+  "generatedAt": "2026-12-10T00:16:30Z",
+  "cards": [
+    {
+      "id": "rbm-card-1",
+      "section": "overview",
+      "color": "green",
+      "badge": "AIM",
+      "title": "Two jobs on one page",
+      "summary": "Home opens on a record canvas for Fifth or Leverage. Constructions draws one named theorem or studio scene and prints its formula.",
+      "bullets": [
+        "Initial view is the record in src/routes/index.tsx",
+        "Studio kicker is Relational geometry"
+      ],
+      "evidence": ["src/routes/index.tsx", "src/components/studio.tsx", "src/components/record.tsx"]
+    },
+    {
+      "id": "rbm-card-2",
+      "section": "findings",
+      "color": "green",
+      "badge": "WORKS",
+      "title": "Ten theorems are written down",
+      "summary": "The workshop registers ten theorem modules plus epicycles, a spiral field, prime rays, and golden gears. Each theorem carries a formula and a paragraph.",
+      "bullets": [
+        "THEOREMS lists hopf through relative",
+        "Stage calls drawTheorem for those ids"
+      ],
+      "evidence": ["src/viz/theorems/index.ts", "src/components/stage.tsx", "src/viz/theorems/hopf.ts"]
+    },
+    {
+      "id": "rbm-card-3",
+      "section": "findings",
+      "color": "green",
+      "badge": "STORY",
+      "title": "A picture book that expects two songs",
+      "summary": "The child story is that the page draws moving math meant to follow a song, and the workshop explains each idea with a formula.",
+      "bullets": [
+        "Captions are timed tables, verses not copied here",
+        "Piece lengths are 205.94s and 223.15s"
+      ],
+      "evidence": ["src/viz/lyrics.ts", "src/viz/fifth-lyrics.ts", "src/viz/record.ts"]
+    },
+    {
+      "id": "rbm-card-4",
+      "section": "risks",
+      "color": "red",
+      "badge": "GAP",
+      "title": "The songs are not in the box",
+      "summary": "The player requests /fifth.mp3 and /song.mp3. Both names are gitignored, absent on disk, and absent from the pinned commit tree.",
+      "bullets": [
+        "public/ listing has no audio",
+        "GitHub tree for bce0780 is not truncated and has no mp3"
+      ],
+      "evidence": [".gitignore", "src/components/record.tsx"]
+    },
+    {
+      "id": "rbm-card-5",
+      "section": "risks",
+      "color": "red",
+      "badge": "SPLIT",
+      "title": "The song picture is its own painter",
+      "summary": "The record names theorem ids in ORDER and does not call drawTheorem. The document description names four studio scenes and omits the record that opens first.",
+      "bullets": [
+        "record.ts imports epicycles, field, palette, primes",
+        "__root.tsx description disagrees with the home view"
+      ],
+      "evidence": ["src/viz/record.ts", "src/routes/__root.tsx"]
+    },
+    {
+      "id": "rbm-card-6",
+      "section": "choices",
+      "color": "amber",
+      "badge": "ATTEST",
+      "title": "A human still has to attest the aim",
+      "summary": "The purpose-test sentence is an inference. This agent does not ratify it. A changed aim needs a new linked run.",
+      "bullets": [
+        "Attest or replace the sentence in 12-aim.md",
+        "Choose whether the record should call the theorem drawers"
+      ],
+      "evidence": ["src/components/studio.tsx", "src/viz/record.ts"]
+    },
+    {
+      "id": "rbm-card-7",
+      "section": "choices",
+      "color": "amber",
+      "badge": "FORK",
+      "title": "Scaffold is present and unused",
+      "summary": "Auth, a Better Auth migration, and a peer-room module are in the tree. The auth provider returns its children unchanged, and the two views do not query them.",
+      "bullets": [
+        "Leave the scaffold until a human asks for accounts",
+        "No README and no license file"
+      ],
+      "evidence": ["src/lib/auth/provider.tsx", "migrations/auth/0001_auth.sql", "package.json"]
+    },
+    {
+      "id": "rbm-card-8",
+      "section": "plan",
+      "color": "blue",
+      "badge": "NEXT",
+      "title": "Restore the audio or drop the request",
+      "summary": "The smallest product move, after attestation, is the soundtrack decision. Tests for src/viz are not in the npm test list and were not run.",
+      "bullets": [
+        "Do not start by wiring sign-in",
+        "Keep this pull request a review of the research notes"
+      ],
+      "evidence": ["package.json", ".gitignore"]
+    },
+    {
+      "id": "rbm-card-9",
+      "section": "plan",
+      "color": "blue",
+      "badge": "DONE",
+      "title": "Finished is this same page, playing",
+      "summary": "Completion means the existing record and workshop, with the songs available and the words on the page matching both screens. That picture is a proposal.",
+      "bullets": [
+        "Separate four-lens letters were not written",
+        "Sanctum combined letter is 14-when-done.md"
+      ],
+      "evidence": ["src/components/record.tsx", "src/components/studio.tsx"]
+    },
+    {
+      "id": "rbm-card-10",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "GATES",
+      "title": "Sanctum stopped at the human gate",
+      "summary": "Inventory finished with zero errors and 119 files. No browser session and no product tests ran. Full council and language experts were not requested.",
+      "bullets": [
+        "Bound commit bce078057c4e9cdee1499531249c3a94d969eb87",
+        "Fingerprint is not that commit"
+      ],
+      "evidence": ["src/routes/index.tsx", "src/viz/theorems/index.ts"]
+    }
+  ]
+}

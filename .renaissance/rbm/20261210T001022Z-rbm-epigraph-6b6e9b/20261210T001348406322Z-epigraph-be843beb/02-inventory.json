@@ -1,0 +1,1260 @@
+{
+  "bytes_read": 774017,
+  "coverage": "complete_with_declared_exclusions",
+  "entries_seen": 143,
+  "entrypoints": [
+    "package.json"
+  ],
+  "errors": [],
+  "files": [
+    {
+      "binary": false,
+      "bytes": 137,
+      "family": null,
+      "language": null,
+      "lines": 14,
+      "path": ".gitignore",
+      "sha256": "be0f41eb2c432de6b1320bf3fe03216cd4be823b0ab78afe3967269dc28a0a6b"
+    },
+    {
+      "binary": false,
+      "bytes": 90,
+      "family": null,
+      "language": null,
+      "lines": 6,
+      "path": ".prettierrc",
+      "sha256": "d5f90f76c5b68ce7be5ba077813f97e1983511b8c314764537345a538c1261f4"
+    },
+    {
+      "binary": false,
+      "bytes": 19005,
+      "family": "prose",
+      "language": "Markdown",
+      "lines": 352,
+      "path": "AGENTS.md",
+      "sha256": "5697d2fefb9bf4dbe5551ac39203e4826547659198a6e80e1041d42b8fc53c8a"
+    },
+    {
+      "binary": false,
+      "bytes": 1277,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 47,
+      "path": "eslint.config.mjs",
+      "sha256": "9c79df07c33ff6aa13876bdd1e7e6652aa1ecb377c7b7f029f7915d215ee4488"
+    },
+    {
+      "binary": false,
+      "bytes": 2739,
+      "family": "code",
+      "language": "SQL",
+      "lines": 67,
+      "path": "migrations/auth/0001_auth.sql",
+      "sha256": "f953cacc448c0c81ae4fe63e66b0e59569e840782ad279fdee201dff529363e9"
+    },
+    {
+      "binary": false,
+      "bytes": 3542,
+      "family": "config",
+      "language": "JSON",
+      "lines": 97,
+      "path": "package.json",
+      "sha256": "c138a44993e23d255bdc0d2054f692f0ef61df5718deb44701d756fa3b99cb50"
+    },
+    {
+      "binary": true,
+      "bytes": 2100,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "public/__grok/icon-180.png",
+      "sha256": "3cf5d17d294b51c6cca6c86070309b88554b7ad702b0412e8e2709a01990bc8a"
+    },
+    {
+      "binary": false,
+      "bytes": 1811,
+      "family": null,
+      "language": null,
+      "lines": 13,
+      "path": "public/__grok/install/assets/homescreen/glass-puzzle.svg",
+      "sha256": "a677c9356c23d1e699559ddbffac97cd135c2782cd893fb34f3738f6d11bee17"
+    },
+    {
+      "binary": false,
+      "bytes": 2388,
+      "family": null,
+      "language": null,
+      "lines": 10,
+      "path": "public/__grok/install/assets/homescreen/glass-share.svg",
+      "sha256": "efad1b4b507a68c1f1af4aad2c93e8c24076224aa593da86677697f543d026d6"
+    },
+    {
+      "binary": false,
+      "bytes": 1059,
+      "family": null,
+      "language": null,
+      "lines": 6,
+      "path": "public/__grok/install/assets/homescreen/logo-grok.svg",
+      "sha256": "0654e3e59cce69856f38525cbfe4ab3a9ef52d4b64c8532dd0bc1a3f34fcb5b1"
+    },
+    {
+      "binary": true,
+      "bytes": 101843,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "public/__grok/install/assets/homescreen/ob-ipad.png",
+      "sha256": "4c9b09a4660c662b394597d551a04124293b0e37a7a7c72271dd2948c4499a14"
+    },
+    {
+      "binary": true,
+      "bytes": 103612,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "public/__grok/install/assets/homescreen/ob-phone.png",
+      "sha256": "80e0a5ede614d9b920c67d7cb79c80a79134687b1fc9f560384e896a88e302db"
+    },
+    {
+      "binary": false,
+      "bytes": 2401,
+      "family": null,
+      "language": null,
+      "lines": 6,
+      "path": "public/__grok/install/assets/homescreen/plus.svg",
+      "sha256": "c2c94be46aa2c3c2fda95d7c6f2fc6d0b656d1f5847828d5d95b5a81a6f4f20d"
+    },
+    {
+      "binary": false,
+      "bytes": 6717,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 375,
+      "path": "public/__grok/install/styles.css",
+      "sha256": "7e8e881302f58e54a9c07e7be395692d3de20fdaa27ce358531cc8dcca472cb6"
+    },
+    {
+      "binary": false,
+      "bytes": 354,
+      "family": null,
+      "language": null,
+      "lines": 6,
+      "path": "public/favicon.svg",
+      "sha256": "3765ad02bf1c4a832791ba808cbbe8a75264d1da5f9975cb3c2756d4c1793200"
+    },
+    {
+      "binary": true,
+      "bytes": 34974,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "public/og.jpg",
+      "sha256": "41137b61e7efb0d21ecd85596d2f3ca6c660eddfb9451431760ff352f62f4795"
+    },
+    {
+      "binary": true,
+      "bytes": 24907,
+      "family": null,
+      "language": null,
+      "lines": null,
+      "path": "public/x-banner.jpg",
+      "sha256": "d4b6f3a256b8ba18b38a4c4d7b9bf46629082c002ff15322934a2f125f09ec99"
+    },
+    {
+      "binary": false,
+      "bytes": 1278,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 34,
+      "path": "scripts/app-env-plugin.mjs",
+      "sha256": "92962d2361a98413c0cef80b31266d49b063cf4ecf6421bb99f57f6eef4ed7b6"
+    },
+    {
+      "binary": false,
+      "bytes": 9609,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 227,
+      "path": "scripts/brand-check.mjs",
+      "sha256": "318f33ce7b29b55c386cc8847084068777880f795a5082043229bb06686be035"
+    },
+    {
+      "binary": false,
+      "bytes": 15084,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 373,
+      "path": "scripts/brand-check.test.mjs",
+      "sha256": "3dada9e907cf63d4127588268f38987e72108639e65a2694aebf4ee35aa9f309"
+    },
+    {
+      "binary": false,
+      "bytes": 1724,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 47,
+      "path": "scripts/browser-guard.mjs",
+      "sha256": "c6fb865defe5a37bd94e3805b00311d4e8267daf92812e39f62b1213d947265e"
+    },
+    {
+      "binary": false,
+      "bytes": 4663,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 128,
+      "path": "scripts/browser-smoke-verdict.mjs",
+      "sha256": "5699614f7fa62515e25ba9cca6397db2770cf6feb9b973f3c19f2915874c53de"
+    },
+    {
+      "binary": false,
+      "bytes": 15643,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 416,
+      "path": "scripts/browser-smoke-verdict.test.mjs",
+      "sha256": "48b3924b41d606f94a9b8faae47ff350b84978fdd5ab3f6ca01640ed4c7087d7"
+    },
+    {
+      "binary": false,
+      "bytes": 6042,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 177,
+      "path": "scripts/browser-smoke.mjs",
+      "sha256": "2e1cc3136f33bd74b73b4b3dba812e74ac299c24893b9a7c406e9bbeaf46571f"
+    },
+    {
+      "binary": false,
+      "bytes": 4203,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 109,
+      "path": "scripts/check-auth-invariant.mjs",
+      "sha256": "d712203c4bc92c197c342e5c91660fc5a141a31171f22f35c505a0bff45f98ee"
+    },
+    {
+      "binary": false,
+      "bytes": 4218,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 110,
+      "path": "scripts/check-auth-invariant.test.mjs",
+      "sha256": "75a58f44dffb2fc77eb47473638646f607dba26a68a6900156031c7b6227cf3c"
+    },
+    {
+      "binary": false,
+      "bytes": 6615,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 190,
+      "path": "scripts/grok-pwa-plugin.mjs",
+      "sha256": "36331d0bc0664debb5068bd6869d3089dc41555b7770c9ccb577d8845958835c"
+    },
+    {
+      "binary": false,
+      "bytes": 21850,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 541,
+      "path": "scripts/grok-pwa-plugin.test.mjs",
+      "sha256": "816c6b867c7230d739f69598202c0903e4332632293d548bde74c8d875ed8e5c"
+    },
+    {
+      "binary": false,
+      "bytes": 3206,
+      "family": null,
+      "language": null,
+      "lines": 81,
+      "path": "scripts/grok-pwa-shared.d.mts",
+      "sha256": "f4db33fcf35ef3f25fca05d1b42494b6f607c44a4d728ed3e989e65a3a1ea9d0"
+    },
+    {
+      "binary": false,
+      "bytes": 18225,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 541,
+      "path": "scripts/grok-pwa-shared.mjs",
+      "sha256": "99bf3caab5e4c2a30fe748a196cfa4074a9e039efec16f57c83efe325bcadd9e"
+    },
+    {
+      "binary": false,
+      "bytes": 5658,
+      "family": "markup",
+      "language": "HTML",
+      "lines": 147,
+      "path": "scripts/install-page.html",
+      "sha256": "5f8fe91f837db8d74d68db5e057948918bd9299e097700e0bd18f1cf5f94e586"
+    },
+    {
+      "binary": false,
+      "bytes": 3181,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 90,
+      "path": "scripts/migrate.mjs",
+      "sha256": "e1a31c8046a099df37b4bcbcafa4f4f7d7d18b1f1f0dc6d79676d41c4be976be"
+    },
+    {
+      "binary": false,
+      "bytes": 1525,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 46,
+      "path": "scripts/migration-plan.mjs",
+      "sha256": "9305d8cfe8cdad73671065d675c89d0f20075d18c756f9aba5043b72e7c19a0d"
+    },
+    {
+      "binary": false,
+      "bytes": 3558,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 90,
+      "path": "scripts/migration-plan.test.mjs",
+      "sha256": "9787b5f5f1a7057db94f0a5a8c89abf6ec569fd22d26f99be1c248a2a9f0c082"
+    },
+    {
+      "binary": false,
+      "bytes": 1762,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 42,
+      "path": "scripts/preview-thumbnail.mjs",
+      "sha256": "fd7263a1dd76f788c2b51e9381e1f1de1a58993fd94e01040285556cd38c0c40"
+    },
+    {
+      "binary": false,
+      "bytes": 11074,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 343,
+      "path": "scripts/preview.mjs",
+      "sha256": "b366b1c28844cda81d21e36a88af5f548bdec6a5a4b3000aac12be3ec99cf605"
+    },
+    {
+      "binary": false,
+      "bytes": 9207,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 257,
+      "path": "scripts/preview.test.mjs",
+      "sha256": "0105fe41d056ecc22c586a191a9cbd7d0e838b7c878d6993c8c9573c7ea708b1"
+    },
+    {
+      "binary": false,
+      "bytes": 5971,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 160,
+      "path": "scripts/sign-out-plan.mjs",
+      "sha256": "32ae072de23b5138bf849c344caf72ab2dab6cb4617ab9915db4e4f5b9c7e2f0"
+    },
+    {
+      "binary": false,
+      "bytes": 8659,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 248,
+      "path": "scripts/sign-out-plan.test.mjs",
+      "sha256": "1942e32f4b6a9d8b62733338b0f0e1a7d84ed278b4e6c4f24fa7616a3abc694e"
+    },
+    {
+      "binary": false,
+      "bytes": 4601,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 130,
+      "path": "scripts/with-app-env.mjs",
+      "sha256": "a846b68bd3645299c23eef965d9ef226df3a500d345d7576c23f7a2b2ff643c7"
+    },
+    {
+      "binary": false,
+      "bytes": 4466,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 128,
+      "path": "scripts/with-app-env.test.mjs",
+      "sha256": "384ea7d0d20f980f733ee38d8f48b0bedd8a4ad39c80ca4792b9aeebcb275851"
+    },
+    {
+      "binary": false,
+      "bytes": 3607,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 94,
+      "path": "scripts/write-atomic.mjs",
+      "sha256": "650b62e8aa38697e1b931049025afe3aac829e6761a8aadf428712faef8b1544"
+    },
+    {
+      "binary": false,
+      "bytes": 7505,
+      "family": "code",
+      "language": "JavaScript",
+      "lines": 201,
+      "path": "scripts/write-atomic.test.mjs",
+      "sha256": "e266ac99149651c368715317820934f0e8942db0fc763725ca4a096bf169ad3b"
+    },
+    {
+      "binary": false,
+      "bytes": 3606,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 111,
+      "path": "server/middleware/grok-pwa.ts",
+      "sha256": "340f1fed44355a61fefdaf29a752c524ac029afb00bea3f40cc996cdb289d2f8"
+    },
+    {
+      "binary": false,
+      "bytes": 262,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 13,
+      "path": "server/virtual-grok-og-identity.d.ts",
+      "sha256": "74847f2b2bade154ac07dabb239c4718a745c095df530e78b8f1ef9f053edfa2"
+    },
+    {
+      "binary": false,
+      "bytes": 668,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 26,
+      "path": "src/components/preview-host-bridge.tsx",
+      "sha256": "e4277e80ce127e7305057fb280d03d0703c5c7115b17d2e2aecf000e4867555e"
+    },
+    {
+      "binary": false,
+      "bytes": 5906,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 180,
+      "path": "src/components/record.tsx",
+      "sha256": "8147d1e3415e820bf53376162a2c88859a625e63580b53538299e981790855a4"
+    },
+    {
+      "binary": false,
+      "bytes": 8540,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 308,
+      "path": "src/components/stage.tsx",
+      "sha256": "0265ab18f0bb22ac121cfbd14822c1b082ccac4e2cedec1537f82fc1cf1f8e45"
+    },
+    {
+      "binary": false,
+      "bytes": 10537,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 269,
+      "path": "src/components/studio.tsx",
+      "sha256": "1d4a3ab1cc876863c507d9a380b26bd2c0011b7e13fad64dece1256d94f28609"
+    },
+    {
+      "binary": false,
+      "bytes": 15944,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 498,
+      "path": "src/lib/app-data/app-data.test.ts",
+      "sha256": "ec0c40fdaafb4e3d551086de9f9b4a745da7c252f7fbbc5c51a8b1b0a541391e"
+    },
+    {
+      "binary": false,
+      "bytes": 11867,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 427,
+      "path": "src/lib/app-data/client.server.ts",
+      "sha256": "ab544af8b5b96e16248fdcf7ce634c132ccd3659c33cf0daa22f6e74ef5a5da0"
+    },
+    {
+      "binary": false,
+      "bytes": 1994,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 78,
+      "path": "src/lib/app-data/errors.ts",
+      "sha256": "8e0dd8d761b2a5a1cafcb7523e2063151f0b6677837b19c3f6d494af148f3889"
+    },
+    {
+      "binary": false,
+      "bytes": 598,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 21,
+      "path": "src/lib/app-data/index.ts",
+      "sha256": "72cf57dc1a863f9693d34c11772ba4bae790cc17d9efb1e8619b8a2e6247a7fa"
+    },
+    {
+      "binary": false,
+      "bytes": 856,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 33,
+      "path": "src/lib/app-data/login.ts",
+      "sha256": "fbc723841bb67148dd9de12ed614ba6c095d799a533309857cc4d202d6be5ad9"
+    },
+    {
+      "binary": false,
+      "bytes": 1146,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 36,
+      "path": "src/lib/app-data/readiness-schedule.test.ts",
+      "sha256": "97c87401c474b9f87f2e21152fb377744f353736848f0044466ba2e260b06745"
+    },
+    {
+      "binary": false,
+      "bytes": 506,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 18,
+      "path": "src/lib/app-data/readiness-schedule.ts",
+      "sha256": "3ea7f192220446b08747f3ef76c7d2fe150356470621f2220738b23e7976f683"
+    },
+    {
+      "binary": false,
+      "bytes": 366,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 10,
+      "path": "src/lib/app-data/readiness.ts",
+      "sha256": "377786c1cf739eb9dc7c8b2bdcd09991686a700375a67a0c6e73b4334d394da1"
+    },
+    {
+      "binary": false,
+      "bytes": 476,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 11,
+      "path": "src/lib/app-data/server-only.ts",
+      "sha256": "82821474088face6b9fcadad49793629e5f07a16386402b816262a1c070a3210"
+    },
+    {
+      "binary": false,
+      "bytes": 1361,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 50,
+      "path": "src/lib/app-data/types.ts",
+      "sha256": "65f3c7566db12661ee9d3633eaae66a85505e00f57a61c258fa72bd22881489f"
+    },
+    {
+      "binary": false,
+      "bytes": 3892,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 120,
+      "path": "src/lib/app-data/use-connector-readiness.ts",
+      "sha256": "57e6d2b3709be83ac2eed9c42eaa822a067fb5aa44a6098c982892c43f3a4f2f"
+    },
+    {
+      "binary": false,
+      "bytes": 9714,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 236,
+      "path": "src/lib/auth/client.ts",
+      "sha256": "4bca649afb627b11231a7b31acfcffe9323efddebc05944b2d769d2b8589294f"
+    },
+    {
+      "binary": false,
+      "bytes": 442,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 10,
+      "path": "src/lib/auth/email-password.ts",
+      "sha256": "9b1da7c786e48adfa9a6f7c485bcf5817cf2075a601d8726a965f11171910354"
+    },
+    {
+      "binary": false,
+      "bytes": 5706,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 206,
+      "path": "src/lib/auth/gate-identity.server.ts",
+      "sha256": "96546b8b6910a01163c36c34a0d417d803bec222b93304be764d810838764159"
+    },
+    {
+      "binary": false,
+      "bytes": 14346,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 495,
+      "path": "src/lib/auth/gate-identity.test.ts",
+      "sha256": "21202fb2b56ffd10cb9b5bb7d9f305be88cce3902b858f73cea914df05ce2652"
+    },
+    {
+      "binary": false,
+      "bytes": 879,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 18,
+      "path": "src/lib/auth/gate-session-marker.ts",
+      "sha256": "3dbf8cb789b0288f9d5c53b1515a3e87d265fcb22e11fe28dc3289c4bd7c06eb"
+    },
+    {
+      "binary": false,
+      "bytes": 11980,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 339,
+      "path": "src/lib/auth/gate-session.server.ts",
+      "sha256": "68aa500523ca2f0ad5c7ba34372c10aa1851a9774f8567c6b7781af5dd6cf204"
+    },
+    {
+      "binary": false,
+      "bytes": 4924,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 132,
+      "path": "src/lib/auth/gates.tsx",
+      "sha256": "39950c211bd4ad4f7129082bf5a43a42ff23975e681b99fd7cfbce372f83a5be"
+    },
+    {
+      "binary": false,
+      "bytes": 2386,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 52,
+      "path": "src/lib/auth/isolation.server.ts",
+      "sha256": "a4adf6a5d548e70a0be52d7efdc7433126028908072b47bf9f92135d9ee558a0"
+    },
+    {
+      "binary": false,
+      "bytes": 2462,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 47,
+      "path": "src/lib/auth/middleware.ts",
+      "sha256": "8dc37c4e9bd583f175402330d0952ef4d584c7410723cc2649c4046d5084bd80"
+    },
+    {
+      "binary": false,
+      "bytes": 4088,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 138,
+      "path": "src/lib/auth/pglite-dialect.ts",
+      "sha256": "bd66925574245cd47cdd98b5c068dd7b4ee4a51c9439e8421dc54c62fe7c4f50"
+    },
+    {
+      "binary": false,
+      "bytes": 6133,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 178,
+      "path": "src/lib/auth/popup.server.ts",
+      "sha256": "81f8833d9ab639f76b86f4bb23fed42a04cec4b0c6d90b7a67425a9232c9bb4a"
+    },
+    {
+      "binary": false,
+      "bytes": 1679,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 32,
+      "path": "src/lib/auth/preview.ts",
+      "sha256": "d52a3654a5cef7e841cbca789fd106dc464ea55db574f02aa5d295b7350f8664"
+    },
+    {
+      "binary": false,
+      "bytes": 593,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 15,
+      "path": "src/lib/auth/provider.tsx",
+      "sha256": "4cbbc7f8cc1765788ad65455a33f64dcdafc6fe4ed1d13f90ccfa0ba4c13d1f3"
+    },
+    {
+      "binary": false,
+      "bytes": 1486,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 31,
+      "path": "src/lib/auth/providers.ts",
+      "sha256": "4acefac17931529bdeab053588a917b06e44abdb67a275a2ca1c7841080c6a78"
+    },
+    {
+      "binary": false,
+      "bytes": 12548,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 261,
+      "path": "src/lib/auth/server.ts",
+      "sha256": "e0544cadbfa1a09c3cb4cf2a0ec187dbbb2831aebf7de887a3c858abdd72ca43"
+    },
+    {
+      "binary": false,
+      "bytes": 854,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 30,
+      "path": "src/lib/auth/sign-in-gate.test.ts",
+      "sha256": "2c352588cb6a8f58faf3aecc1d1f418ae827ddbb6a5eca8e56668ec72cd328d2"
+    },
+    {
+      "binary": false,
+      "bytes": 332,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 13,
+      "path": "src/lib/auth/sign-in-gate.ts",
+      "sha256": "d2c65c20ab50ae41657ceecd61ded005fac29315deace9fc4d966cf56300754c"
+    },
+    {
+      "binary": false,
+      "bytes": 3626,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 86,
+      "path": "src/lib/auth/use-current-user.ts",
+      "sha256": "6444e7a0e6b908ad47c73981d63552ec0d33225f24a6c63370b9cec8088442d6"
+    },
+    {
+      "binary": false,
+      "bytes": 3874,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 97,
+      "path": "src/lib/auth/verify.server.ts",
+      "sha256": "42a7d5c1b17027ba004d6524a7f7bb4827b908d75ee3c3aefc940fa9c891c2ee"
+    },
+    {
+      "binary": false,
+      "bytes": 9525,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 238,
+      "path": "src/lib/db.ts",
+      "sha256": "8decf7689ff4833ad2f6f263eff9041dd2a68ce923824fa1d55ad620dea72e49"
+    },
+    {
+      "binary": false,
+      "bytes": 477,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 14,
+      "path": "src/lib/env.server.ts",
+      "sha256": "9b834e0978ae76332a65a05f5bc75f80684db8c6aa638916869385c12e3343d5"
+    },
+    {
+      "binary": false,
+      "bytes": 1029,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 29,
+      "path": "src/lib/error-component.tsx",
+      "sha256": "d219e4297409810a21bd382e60169faf69243d49dafd17cb0ea3a1888082b2f4"
+    },
+    {
+      "binary": false,
+      "bytes": 169,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 9,
+      "path": "src/lib/multiplayer/index.ts",
+      "sha256": "bcb96816a2135e315078e2e7d0eda5522579b0caf9e768dc6c34294e4fa49137"
+    },
+    {
+      "binary": false,
+      "bytes": 20579,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 570,
+      "path": "src/lib/multiplayer/p2p.ts",
+      "sha256": "4d0d2492ac249a2cf267c8d2db7688b5a2c488ab640da7727c0f1b73c2e92f60"
+    },
+    {
+      "binary": false,
+      "bytes": 65,
+      "family": "config",
+      "language": "JSON",
+      "lines": 5,
+      "path": "src/lib/og/site.json",
+      "sha256": "7921fc9ebecd6114c09c2181bd862913d8d0ab6593d01a1232707db25583fcf8"
+    },
+    {
+      "binary": false,
+      "bytes": 1855,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 56,
+      "path": "src/lib/preview-embedder-origin.ts",
+      "sha256": "c2d5e1acc5653ff2abc08a5eeb5feb3331f4e3d7c751ec83d60dee83cf33a6ee"
+    },
+    {
+      "binary": false,
+      "bytes": 9595,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 307,
+      "path": "src/lib/preview-host-bridge.ts",
+      "sha256": "63a91311378037680b6be414937295069ec2950520d1dc959741cf430ba6b38b"
+    },
+    {
+      "binary": false,
+      "bytes": 1794,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 38,
+      "path": "src/lib/preview-path-prefix.test.ts",
+      "sha256": "08da80da191446ed449da9a1180ccaaeebb8eaf295bf3ef9f0a5fcca51860ce1"
+    },
+    {
+      "binary": false,
+      "bytes": 1458,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 41,
+      "path": "src/lib/preview-path-prefix.ts",
+      "sha256": "d46d4c21d47c2765198352b649037def35371c3995525cc42f5aff6a0f1519b7"
+    },
+    {
+      "binary": false,
+      "bytes": 382,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 12,
+      "path": "src/router.tsx",
+      "sha256": "0b72f2ad19d5a6e60d1e699d2fe0e4c0a2fa00d88881314e51a0e79fb1541611"
+    },
+    {
+      "binary": false,
+      "bytes": 1471,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 43,
+      "path": "src/routes/__root.tsx",
+      "sha256": "797e23354ba56f26aed2b4e32f216cda5ccf799c6d5e4b803f3c67c576980ee6"
+    },
+    {
+      "binary": false,
+      "bytes": 470,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 12,
+      "path": "src/routes/index.tsx",
+      "sha256": "ea089e58a0316c7479e94593aaaa32af43b6d6c7c1702fa6d9d0515c54beeec7"
+    },
+    {
+      "binary": false,
+      "bytes": 6700,
+      "family": "markup",
+      "language": "CSS",
+      "lines": 412,
+      "path": "src/styles.css",
+      "sha256": "650729624691c72e89420718f58fc431d2cb8b0c1b263b42c7385ba2a3a121e6"
+    },
+    {
+      "binary": false,
+      "bytes": 4508,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 174,
+      "path": "src/viz/epicycles.ts",
+      "sha256": "80e266d71caae80147b16b25bf4dab8b6fecfd968743808e5729499b50772cfa"
+    },
+    {
+      "binary": false,
+      "bytes": 871,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 32,
+      "path": "src/viz/field.ts",
+      "sha256": "98103afb5cf06f4a24ef006a1ac0d8bb02f5f41e0b19ee098eb1d53bc5863305"
+    },
+    {
+      "binary": false,
+      "bytes": 2789,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 33,
+      "path": "src/viz/fifth-lyrics.ts",
+      "sha256": "2140d8255815ed0841bb708a65eb1e90536995f1d8c8c1f899b3e4d16e7601ae"
+    },
+    {
+      "binary": false,
+      "bytes": 551,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 23,
+      "path": "src/viz/gears.ts",
+      "sha256": "35e6026c142ad9587343c34e4961638b261de20f4d4f51a4c144de373dcebcad"
+    },
+    {
+      "binary": false,
+      "bytes": 5869,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 72,
+      "path": "src/viz/lyrics.ts",
+      "sha256": "b67b778c857885cdd6b6a9b0bf2bb21540376b545a936e5cd108e1a1288d49d8"
+    },
+    {
+      "binary": false,
+      "bytes": 265,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 10,
+      "path": "src/viz/palette.ts",
+      "sha256": "7194122f7207382b69836ad0ca53ebc9d15b8e7b86cb053f7bd87e2f2936bf7b"
+    },
+    {
+      "binary": false,
+      "bytes": 349,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 13,
+      "path": "src/viz/primes.ts",
+      "sha256": "1fe7df4235aa14caaf9dc89d00891abead9dfc50cff32a742b3e7fa1bc317496"
+    },
+    {
+      "binary": false,
+      "bytes": 4248,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 160,
+      "path": "src/viz/quat.ts",
+      "sha256": "4ff7f51719374ad0c580c87bbdca1f147792189a847d925e846067be4bd7b087"
+    },
+    {
+      "binary": false,
+      "bytes": 15838,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 538,
+      "path": "src/viz/record.ts",
+      "sha256": "77cf41f634c77dc0028491c1df602a3ad0d176b76da0f32bc68237de8c6d334f"
+    },
+    {
+      "binary": false,
+      "bytes": 3016,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 55,
+      "path": "src/viz/theorems/charts.ts",
+      "sha256": "b5dc2493158ec060b3fea362547e72185a6ec8a146fd91dfe26dadeb7fa8619c"
+    },
+    {
+      "binary": false,
+      "bytes": 2444,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 50,
+      "path": "src/viz/theorems/covariance.ts",
+      "sha256": "742291b0dc9618497eaf8c418461d29b986a9ec565471826c8a71a371a759148"
+    },
+    {
+      "binary": false,
+      "bytes": 1695,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 50,
+      "path": "src/viz/theorems/drawkit.ts",
+      "sha256": "b3f67c9b0565e1fb8e39b23e67c60f6f055add92bb353252ee0b70c5876eb933"
+    },
+    {
+      "binary": false,
+      "bytes": 2244,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 48,
+      "path": "src/viz/theorems/holonomy.ts",
+      "sha256": "e6a8724a80b0f506ef543e730acc3e450d02275c440a94276c7ff35f34c40073"
+    },
+    {
+      "binary": false,
+      "bytes": 2268,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 44,
+      "path": "src/viz/theorems/hopf.ts",
+      "sha256": "720a98582c18892efdfabfd51f2076d6d9063e8a7edb6fec59844a97e774090c"
+    },
+    {
+      "binary": false,
+      "bytes": 1286,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 40,
+      "path": "src/viz/theorems/index.ts",
+      "sha256": "6e54ed9d18d169d6d21481b674d823e00e3d53a0f108f026db10c584308d875b"
+    },
+    {
+      "binary": false,
+      "bytes": 2264,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 50,
+      "path": "src/viz/theorems/kernel.ts",
+      "sha256": "01ceaa648d6e14e29add3c460bdd19ca42c0ec89e29623b88bff06a0c51c388f"
+    },
+    {
+      "binary": false,
+      "bytes": 2115,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 41,
+      "path": "src/viz/theorems/payload.ts",
+      "sha256": "799c2ed7324a1db04df51ee578d39c2ba40ae051ab48b888163809db93b39b6d"
+    },
+    {
+      "binary": false,
+      "bytes": 1963,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 36,
+      "path": "src/viz/theorems/relative.ts",
+      "sha256": "65dc30039932e48aa18079923f976d454301051a392c8a63d5021b3f249868f2"
+    },
+    {
+      "binary": false,
+      "bytes": 2369,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 51,
+      "path": "src/viz/theorems/strain.ts",
+      "sha256": "514f9b977247f0a2101fd2617079133bb6c4c63595011e7e202eb99719a3d43c"
+    },
+    {
+      "binary": false,
+      "bytes": 2569,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 68,
+      "path": "src/viz/theorems/turn.ts",
+      "sha256": "2b45de107f87771f7d5501ea302b5aa0f192e225baf3ca1dad7ca1ee75d65662"
+    },
+    {
+      "binary": false,
+      "bytes": 563,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 34,
+      "path": "src/viz/theorems/types.ts",
+      "sha256": "7e57ca1b2af6dcb0019656a571391a9793559c7c2da93d080b791f74dc47abe3"
+    },
+    {
+      "binary": false,
+      "bytes": 1964,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 46,
+      "path": "src/viz/theorems/wilson.ts",
+      "sha256": "a5653a1d7017ae4b5211fd0a25c11793d46bee9419b9d3614f123d87a4ee9a50"
+    },
+    {
+      "binary": false,
+      "bytes": 191,
+      "family": "infra",
+      "language": "Shell",
+      "lines": 8,
+      "path": "startup.sh",
+      "sha256": "5f0db062bbfcc0f7e7d1f8cc4302c4d1bf8fa49676457ec3de68cb74b01f80b8"
+    },
+    {
+      "binary": false,
+      "bytes": 722,
+      "family": "config",
+      "language": "JSON",
+      "lines": 36,
+      "path": "tsconfig.json",
+      "sha256": "8abad87a6c62322f1f4fdff02d5f3f764ea10a98c49cfafccdc288a0dced492f"
+    },
+    {
+      "binary": false,
+      "bytes": 70,
+      "family": "config",
+      "language": "JSON",
+      "lines": 3,
+      "path": "vercel.json",
+      "sha256": "b621d84931055b57a73e6d4547ab4b161b6bfbf091806354d3f6f67d0f57700f"
+    },
+    {
+      "binary": false,
+      "bytes": 6750,
+      "family": "code",
+      "language": "TypeScript",
+      "lines": 183,
+      "path": "vite.config.ts",
+      "sha256": "5451c22b17e7d8408674909b3d231f0ae4a4d017b740491ce7df008d961a7eee"
+    }
+  ],
+  "fingerprint_scope": "included regular-file bytes, relative names, exclusions, errors, and policy; not a Git commit",
+  "git_ref_verified": false,
+  "languages": [
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 71,
+      "lines": 7845,
+      "loc_band": "l",
+      "name": "TypeScript",
+      "role": "product",
+      "sample_paths": [
+        "server/middleware/grok-pwa.ts",
+        "server/virtual-grok-og-identity.d.ts",
+        "src/components/preview-host-bridge.tsx",
+        "src/components/record.tsx",
+        "src/components/stage.tsx"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 25,
+      "lines": 4769,
+      "loc_band": "l",
+      "name": "JavaScript",
+      "role": "product",
+      "sample_paths": [
+        "eslint.config.mjs",
+        "scripts/app-env-plugin.mjs",
+        "scripts/brand-check.mjs",
+        "scripts/brand-check.test.mjs",
+        "scripts/browser-guard.mjs"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "config",
+      "file_count": 4,
+      "lines": 141,
+      "loc_band": "s",
+      "name": "JSON",
+      "role": "support",
+      "sample_paths": [
+        "package.json",
+        "src/lib/og/site.json",
+        "tsconfig.json",
+        "vercel.json"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 2,
+      "lines": 787,
+      "loc_band": "m",
+      "name": "CSS",
+      "role": "support",
+      "sample_paths": [
+        "public/__grok/install/styles.css",
+        "src/styles.css"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "markup",
+      "file_count": 1,
+      "lines": 147,
+      "loc_band": "s",
+      "name": "HTML",
+      "role": "support",
+      "sample_paths": [
+        "scripts/install-page.html"
+      ]
+    },
+    {
+      "expert_eligible": false,
+      "family": "prose",
+      "file_count": 1,
+      "lines": 352,
+      "loc_band": "m",
+      "name": "Markdown",
+      "role": "support",
+      "sample_paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "code",
+      "file_count": 1,
+      "lines": 67,
+      "loc_band": "s",
+      "name": "SQL",
+      "role": "product",
+      "sample_paths": [
+        "migrations/auth/0001_auth.sql"
+      ]
+    },
+    {
+      "expert_eligible": true,
+      "family": "infra",
+      "file_count": 1,
+      "lines": 8,
+      "loc_band": "xs",
+      "name": "Shell",
+      "role": "product",
+      "sample_paths": [
+        "startup.sh"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "path": ".git",
+      "reason": "metadata_vendor_or_generated_directory"
+    },
+    {
+      "path": ".node_modules.lock",
+      "reason": "generated_or_lockfile"
+    },
+    {
+      "path": "package-lock.json",
+      "reason": "generated_or_lockfile"
+    },
+    {
+      "path": "src/routeTree.gen.ts",
+      "reason": "generated_or_lockfile"
+    }
+  ],
+  "policy": {
+    "classification": "filename/extension/shebang heuristic; expert eligibility requires domain review",
+    "credential_name_filter_is_secret_scanner": false,
+    "excluded_directories": [
+      ".aws",
+      ".azure",
+      ".cache",
+      ".git",
+      ".gnupg",
+      ".gradle",
+      ".idea",
+      ".kube",
+      ".next",
+      ".nuxt",
+      ".pnpm-store",
+      ".secrets",
+      ".ssh",
+      ".tox",
+      ".turbo",
+      ".venv",
+      ".vscode",
+      ".yarn",
+      "Carthage",
+      "Pods",
+      "__pycache__",
+      "bower_components",
+      "build",
+      "coverage",
+      "dist",
+      "generated",
+      "node_modules",
+      "out",
+      "secrets",
+      "target",
+      "third_party",
+      "vendor",
+      "venv"
+    ],
+    "gitignore_evaluated": false,
+    "links_followed": false,
+    "max_entries": 50000,
+    "max_file_bytes": 4194304,
+    "max_total_bytes": 134217728
+  },
+  "schema_version": "1.1.0",
+  "scope": ".",
+  "snapshot_fingerprint_sha256": "ff75de39abf0210e7f08486db7ca5c2c38dd7a8aabc18dd6a1f65bdc3139961e",
+  "source_kind": "bounded-local-snapshot"
+}
